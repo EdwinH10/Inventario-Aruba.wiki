@@ -1,0 +1,3 @@
+Aplicación web montada en un servidor de la empresa a la cual los empleados puedan acceder desde algún navegador web, esto para poder consultar, insertar, editar y eliminar algún registro del inventario de elementos aruba (base de datos MySQL)
+Los empleados podrán trabajar o consultar al mismo tiempo esta base de datos, otorgandole integridad a la misma.
+Se agrega una capa de seguridad a la aplicación la cual consiste en iniciar sesión con algún usuario y contraseña dados de alta por el desarrollador
